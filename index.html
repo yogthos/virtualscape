@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtualScape — Head-Coupled Perspective</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene-canvas"></canvas>
+      <div id="video-container">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="landmark-canvas"></canvas>
+      </div>
+      <div id="status">Loading models...</div>
+      <pre id="debug" class="hidden"></pre>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
